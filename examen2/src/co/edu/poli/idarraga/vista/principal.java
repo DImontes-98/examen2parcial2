@@ -35,7 +35,7 @@ public class principal {
             System.out.println("7. Guardar en archivo (serializar)");
             System.out.println("8. Leer archivo (deserializar)");
             System.out.println("9. Salir");
-            System.out.print("Elija una opcion: ");
+            System.out.print("Elija una opcion : ");
             opcion = scanner.nextInt();
             scanner.nextLine();
 
